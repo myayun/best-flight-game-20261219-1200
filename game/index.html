@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Skies — Ring Courier</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1c2c;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%}
+  #help{position:fixed;left:12px;bottom:10px;color:#dff3ff;background:rgba(6,24,38,.62);
+    border:1px solid rgba(140,220,255,.35);border-radius:10px;padding:7px 11px;font-size:12px;
+    letter-spacing:.02em;pointer-events:none;text-shadow:0 1px 2px #000}
+  #help b{color:#ffd166}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="1280" height="720"></canvas></div>
+<div id="help"><b>Enter</b> fly &nbsp;·&nbsp; <b>←→↑↓ / WASD</b> bank &amp; pitch &nbsp;·&nbsp; <b>Shift/Ctrl</b> throttle &nbsp;·&nbsp; <b>F</b> brake &nbsp;·&nbsp; <b>C</b> cockpit &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; drag mouse to steer</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
